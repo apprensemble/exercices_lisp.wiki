@@ -3,7 +3,7 @@ Welcome to the exercices_lisp wiki!
 Principe
 ========
 
-J'ai pensé à un espace ou chacun pourrait echanger des pb lisp ainsi que les solutions que l'on y trouve.
+J'ai pensé à un espace ou l'on pourrait echanger des pb lisp ainsi que les solutions que l'on y trouve.
 
 Fonctionnement
 ==============
