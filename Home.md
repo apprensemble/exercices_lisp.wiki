@@ -8,10 +8,12 @@ J'ai pensé à un espace ou l'on pourrait echanger des pb lisp ainsi que les sol
 Fonctionnement
 ==============
 
-J'hésite entre 
-
-* un dépot par probleme 
 * un dépot par langage
-* une branche par problème. La branche master serait vide et chaque branche serait dédié à un pb, la solution pourrait être dans de multiples langages.
+* une branche par problème. La branche master est vide et chaque branche est dédiée à un pb. 
+* la solution peut-être dans de multiples langages en plus du langage cible.
+* Les problèmes et les solutions peuvent être decrites dans le wiki.
 
-La troisieme solution me semble la plus séduisante.
+Axe d'amélioration
+==================
+
+* rendre la doc plus comprensible et éviter au maximum les redondances. J'ai employé le pod pour mais on peut mieux faire.
